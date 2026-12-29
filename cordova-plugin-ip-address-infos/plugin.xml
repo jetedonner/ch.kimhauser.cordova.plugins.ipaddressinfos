@@ -10,7 +10,7 @@
     <license>MIT</license>
 
     <author email="kim@kimhauser.ch" href="https://kimhauser.ch">
-        Kim-David Hauser (jetedonner on GitHub)
+        Kim-David Hauser (jetedonner)
     </author>
 
     <js-module src="www/ipAddress.js" name="IpAddress">
