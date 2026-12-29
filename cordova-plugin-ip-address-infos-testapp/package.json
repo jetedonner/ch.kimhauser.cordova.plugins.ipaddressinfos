@@ -1,0 +1,16 @@
+{
+  "devDependencies": {
+    "cordova-android": "^15.1.0",
+    "cordova-ios": "^8.2.0",
+    "cordova-plugin-ip-address-infos": "file:../cordova-plugin-ip-address-infos"
+  },
+  "cordova": {
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "plugins": {
+      "cordova-plugin-ip-address-infos": {}
+    }
+  }
+}
